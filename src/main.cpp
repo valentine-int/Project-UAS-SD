@@ -3,15 +3,13 @@
 #include <vector>
 using namespace std;
 
-#define RAYGUI_IMPLEMENTATION
-#include "raygui.h" 
 #include "raylib.h"
+#define RAYGUI_IMPLEMENTATION
+#include "raygui.h"
 
 
 
-
-// --- LOGIKA DATA (SESUAI KODE ASLI FEBY) ---
-
+// LOGIKA DATA
 struct Pasien {
     int id;
     string nama;
